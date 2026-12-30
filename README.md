@@ -8,6 +8,21 @@ Run python -m http.server 8000 from this folder and open http://localhost:8000 i
 
 Would you trade a year of your life for a different answer?
 
+![First birthday](screenshots/EN/01.png)
+
+<details>
+<summary>More screenshots</summary>
+
+![Childhood](screenshots/EN/02.png)
+
+![At the festival](screenshots/EN/03.png)
+
+![Reroll decision](screenshots/EN/04.png)
+
+![Life together](screenshots/EN/05.png)
+
+</details>
+
 ## About the game
 
 At nine, I wrote a letter to my future self.  
@@ -50,6 +65,21 @@ Audio and video editing with FFmpeg. Font preparation with fontTools. Browser te
 
 그날의 대답을 바꾸는 데 내 인생의 1년이 든다면?
 
+![돌잡이](screenshots/KO/01.png)
+
+<details>
+<summary>게임 화면 더 보기</summary>
+
+![어린 시절](screenshots/KO/02.png)
+
+![축제에서의 재회](screenshots/KO/03.png)
+
+![다시 굴리기](screenshots/KO/04.png)
+
+![두 사람의 일상](screenshots/KO/05.png)
+
+</details>
+
 ## 작품 소개
 
 아홉 살, 미래의 나에게 편지를 썼다.  
@@ -85,4 +115,3 @@ Audio and video editing with FFmpeg. Font preparation with fontTools. Browser te
 고운바탕과 고운돋움은 각 고운글꼴 프로젝트가, 나눔손글씨 펜은 NHN이 만들었습니다. 필요한 글자만 골라 글꼴 이름을 바꿨고, 게임에 SIL Open Font License 1.1 원문을 포함했습니다.
 
 소리와 영상 편집에는 FFmpeg, 글꼴 작업에는 fontTools, 브라우저 테스트에는 Playwright를 사용했습니다.
-
