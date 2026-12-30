@@ -63,7 +63,7 @@ Audio and video editing with FFmpeg. Font preparation with fontTools. Browser te
 
 ## 한 줄 소개
 
-그날의 대답을 바꾸는 데 내 인생의 1년이 든다면?
+그날 했던 말을 바꿀 수 있다면, 남은 인생에서 1년을 내줄 수 있을까요?
 
 ![돌잡이](screenshots/KO/01.png)
 
